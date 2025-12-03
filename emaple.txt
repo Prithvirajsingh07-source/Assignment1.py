@@ -1,0 +1,123 @@
+PS C:\Users\thaku> & C:/Users/thaku/AppData/Local/Microsoft/WindowsApps/python3.11.exe c:/Users/thaku/OneDrive/Documents/labassignment.1.py
+=============================================
+    Welcome to the Daily Calorie Tracker!    
+=============================================
+Track your meals and stay healthy!
+
+Enter number of meals you want to log today:5
+Enter meal name 1: breakfast
+Enter calories for breakfast: 350
+Enter meal name 2: snack
+Enter calories for snack: 150
+Enter meal name 3: lunch
+Enter calories for lunch: 550
+Enter meal name 4: eve snack
+Enter calories for eve snack: 200
+Enter meal name 5: dinner
+Enter calories for dinner: 400
+
+Enter your daily calorie limit: 2400
+
+Great! You are within your daily calorie limit.
+
+========== Daily Calorie report ==========
+meal name               calories
+------------------------------------------
+breakfast               350.0
+snack           150.0
+lunch           550.0
+eve snack               200.0
+dinner          400.0
+------------------------------------------
+Total:                  1650.0 calories
+Average:                330.00
+Status:                 Within Limit
+
+Do you want to save this report? (yes/no): yes
+
+Report saved successfully as calorie_report.txt
+
+Report saved successfully as calorie_report.txt
+
+Report saved successfully as calorie_report.txt
+
+Report saved successfully as calorie_report.txt
+
+Report saved successfully as calorie_report.txt
+
+Thank you for using the Daily Calorie Tracker. Stay healthy!
+PS C:\Users\thaku> 
+
+PS C:\Users\thaku\OneDrive\py assignment1> & C:/Users/thaku/AppData/Local/Microsoft/WindowsApps/python3.11.exe "c:/Users/thaku/OneDrive/py assignment1/labassignment.1.py"
+=============================================
+    Welcome to the Daily Calorie Tracker!    
+=============================================
+Track your meals and stay healthy!
+
+Enter number of meals you want to log today:2
+Enter meal name 1: breakfast
+Enter calories for breakfast: 650
+Enter meal name 2: dinner
+Enter calories for dinner: 800
+
+Enter your daily calorie limit: 1500
+
+Great! You are within your daily calorie limit.
+
+========== Daily Calorie report ==========
+meal name               calories
+------------------------------------------
+breakfast               650.0
+dinner          800.0
+------------------------------------------
+Total:                  1450.0 calories
+Average:                725.00
+Status:                 Within Limit
+
+Do you want to save this report? (yes/no): yes
+
+Report saved successfully as calorie_report.txt
+
+Report saved successfully as calorie_report.txt
+
+Thank you for using the Daily Calorie Tracker. Stay healthy!
+PS C:\Users\thaku\OneDrive\py assignment1> 
+
+PS C:\Users\thaku\OneDrive\py assignment1> & C:/Users/thaku/AppData/Local/Microsoft/WindowsApps/python3.11.exe "c:/Users/thaku/OneDrive/py assignment1/labassignment.1.py"
+=============================================
+    Welcome to the Daily Calorie Tracker!    
+=============================================
+Track your meals and stay healthy!
+
+Enter number of meals you want to log today:4
+Enter meal name 1: breakfast
+Enter calories for breakfast: 400
+Enter meal name 2: lunch
+Enter calories for lunch: 800
+Enter meal name 3: eve snack
+Enter calories for eve snack: 200
+Enter meal name 4: dinner
+Enter calories for dinner: 680 
+
+Enter your daily calorie limit: 2000
+
+WARNING: You have exceeded your daily calorie limit!
+
+========== Daily Calorie report ==========
+meal name               calories
+------------------------------------------
+breakfast               400.0
+lunch           800.0
+eve snack               200.0
+dinner          680.0
+------------------------------------------
+Total:                  2080.0 calories
+Average:                520.00
+Status:                 Exceeded
+
+Do you want to save this report? (yes/no): no
+
+Report not saved.
+
+Thank you for using the Daily Calorie Tracker. Stay healthy!
+PS C:\Users\thaku\OneDrive\py assignment1> 
